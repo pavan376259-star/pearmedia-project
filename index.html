@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pear Media Prototype</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Pear Media AI Tool</h1>
+
+<!-- TEXT WORKFLOW -->
+<div class="box">
+    <h2>Text to Image</h2>
+
+    <textarea id="inputText" placeholder="Enter your prompt..."></textarea>
+    <br>
+
+    <button onclick="enhanceText()">Enhance Prompt</button>
+    <p id="enhancedText"></p>
+
+    <button onclick="generateImage()">Generate Image</button>
+    <br><br>
+
+    <img id="outputImage" />
+</div>
+
+<!-- IMAGE WORKFLOW -->
+<div class="box">
+    <h2>Image Upload</h2>
+
+    <input type="file" id="imageUpload" />
+    <br><br>
+
+    <img id="previewImage" />
+    <p id="imageAnalysis"></p>
+
+    <button onclick="analyzeImage()">Analyze Image</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
